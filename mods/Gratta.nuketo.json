@@ -1,0 +1,31 @@
+{
+  "id": "Gratta.nuketo",
+  "kind": "bepinex",
+  "name": "GRatta's Nuketown",
+  "author": "G-Ratta",
+  "description": "A Nuketown sandbox level built with TubeKit: climbable lattices, breakable windows and props, exploding vehicles, and optional Free For All and Gun Game with GRatta's GameModes.",
+  "home": "https://github.com/G-Ratta/GRattas-Nuketown",
+  "license": "MIT",
+  "tags": [
+    "levels"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/G-Ratta/GRattas-Nuketown/releases/download/v0.1.0/GRatta-Nuketown-0.1.0.zip",
+      "file": "GRatta-Nuketown-0.1.0.zip",
+      "size": 103186258,
+      "sha256": "89b5c4b349ea83424bf249c4dbaee78b7391e4b4744abe0dc60ae79b9a1a0526",
+      "game_builds": [
+        "v200599"
+      ],
+      "retubed_min": "0.2.22",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.2.0"
+        }
+      ]
+    }
+  ]
+}
