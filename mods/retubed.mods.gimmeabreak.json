@@ -1,0 +1,21 @@
+{
+  "id": "retubed.mods.gimmeabreak",
+  "kind": "bepinex",
+  "name": "GimmeABreak",
+  "author": "TimBuckrue",
+  "description": "Opening a break action no longer puts its safety back on.",
+  "home": "https://github.com/TimBuckrue/GimmeABreak",
+  "license": "MIT",
+  "tags": ["weapons", "gameplay"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/TimBuckrue/GimmeABreak/releases/download/v1.0.0/H3VR2-GimmeABreak-1.0.0.zip",
+      "file": "H3VR2-GimmeABreak-1.0.0.zip",
+      "size": 6038,
+      "sha256": "e401cb83137cc50b89d4fa0eb78b6c4a1ce4cf602ebe9d6ffa8897d438fcb482",
+      "game_builds": ["v200609"],
+      "retubed_min": "0.3.1"
+    }
+  ]
+}
