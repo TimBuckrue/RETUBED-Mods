@@ -1,0 +1,56 @@
+{
+  "id": "floralys.difficulty",
+  "kind": "bepinex",
+  "name": "Harder Raids",
+  "author": "floralys",
+  "description": "Twenty-one mods in one: five raid difficulties with loot and XP to match, two bosses, better guns, grips, armor and chips, prestige, a new foregrip and two drums.",
+  "home": "https://github.com/danielmainus/Harder-Raids",
+  "license": "MIT",
+  "picture": "https://raw.githubusercontent.com/danielmainus/Harder-Raids/main/picture.png",
+  "tags": [
+    "gameplay",
+    "weapons",
+    "items"
+  ],
+  "provides": [
+    "floralys.ammoinfo",
+    "floralys.ammopouch",
+    "floralys.armor",
+    "floralys.armoredsosigs",
+    "floralys.bettergraphics",
+    "floralys.brightlasers",
+    "floralys.bulwark",
+    "floralys.cheapcapacity",
+    "floralys.fairloot",
+    "floralys.grips",
+    "floralys.gunbalance",
+    "floralys.moremustard",
+    "floralys.prestige",
+    "floralys.quickload",
+    "floralys.rk1drums",
+    "floralys.sharpscopes",
+    "floralys.shortdodge",
+    "floralys.smartchips",
+    "floralys.smoothraids",
+    "floralys.ammostack20"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/danielmainus/Harder-Raids/releases/download/v1.0.0/floralys-Harder_Raids-1.0.0.zip",
+      "file": "floralys-Harder_Raids-1.0.0.zip",
+      "size": 102378803,
+      "sha256": "24868e3136008f88adac948d9a07b4f3208d689c2d9a065eaa55c0f65d7e5936",
+      "game_builds": [
+        "v200609"
+      ],
+      "retubed_min": "0.3.0",
+      "dependencies": [
+        {
+          "id": "retubed.tubekit",
+          "min_version": "1.2.1"
+        }
+      ]
+    }
+  ]
+}
