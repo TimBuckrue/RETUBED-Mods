@@ -1,12 +1,12 @@
 {
   "id": "floralys.difficulty",
   "kind": "bepinex",
-  "name": "Harder Raids",
+  "name": "Complete H3VR2 Overhaul",
   "author": "floralys",
   "description": "Twenty-one mods in one: five raid difficulties with loot and XP to match, two bosses, better guns, grips, armor and chips, prestige, a new foregrip and two drums.",
-  "home": "https://github.com/danielmainus/Harder-Raids",
+  "home": "https://github.com/danielmainus/Complete-H3VR2-Overhaul",
   "license": "MIT",
-  "picture": "https://raw.githubusercontent.com/danielmainus/Harder-Raids/main/picture.png",
+  "picture": "https://raw.githubusercontent.com/danielmainus/Complete-H3VR2-Overhaul/main/picture.png",
   "tags": [
     "gameplay",
     "weapons",
@@ -37,10 +37,10 @@
   "versions": [
     {
       "version": "1.0.0",
-      "url": "https://github.com/danielmainus/Harder-Raids/releases/download/v1.0.0/floralys-Harder_Raids-1.0.0.zip",
-      "file": "floralys-Harder_Raids-1.0.0.zip",
-      "size": 102378803,
-      "sha256": "24868e3136008f88adac948d9a07b4f3208d689c2d9a065eaa55c0f65d7e5936",
+      "url": "https://github.com/danielmainus/Complete-H3VR2-Overhaul/releases/download/v1.0.0/floralys-Complete_H3VR2_Overhaul-1.0.0.zip",
+      "file": "floralys-Complete_H3VR2_Overhaul-1.0.0.zip",
+      "size": 102379558,
+      "sha256": "3f959587eabc41dbcbbb764d3e58c9b4568e8831cc8e6c34a2a22347f3f8045e",
       "game_builds": [
         "v200609"
       ],
